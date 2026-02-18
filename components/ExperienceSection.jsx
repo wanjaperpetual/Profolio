@@ -3,7 +3,7 @@ export default function ExperienceSection() {
     {
       title: "Sales Manager",
       company: "WOODTECH",
-      period: "May 2024 – Present",
+      period: "May 2024 – july 2025",
       responsibilities: [
         "Overseeing timber production and furniture distribution to ensure efficient supply chain operations",
         "Managing inventory control, ensuring optimal stock levels for customer demands",
